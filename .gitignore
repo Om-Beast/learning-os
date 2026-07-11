@@ -1,0 +1,53 @@
+# ==========================================================
+# LearningOS - Professional .gitignore
+# ==========================================================
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+server/.env
+client/.env
+
+# Build
+dist/
+build/
+coverage/
+
+server/dist/
+client/dist/
+
+# TypeScript
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Cache
+.cache/
+.eslintcache
+
+# Temporary Files
+*.tmp
+*.temp
+
+# Deployment
+.vercel/
